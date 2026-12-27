@@ -284,28 +284,28 @@ class _MyHomePageState extends State<MyHomePage> with TickerProviderStateMixin {
                                   ),
                                 ),
                               ),
-                              InkWell(
-                                onTap: () => _launchURL(
-                                    'https://www.sadique.eloaa.com/resume/sadique.pdf'),
-                                child: Padding(
-                                  padding:
-                                      const EdgeInsets.symmetric(vertical: 6),
-                                  child: Row(
-                                    children: const [
-                                      Icon(Icons.download,
-                                          color: Colors.white, size: 20),
-                                      SizedBox(width: 8),
-                                      Text(
-                                        'Download Resume',
-                                        style: TextStyle(
-                                          color: Colors.white70,
-                                          fontSize: 16,
-                                        ),
-                                      ),
-                                    ],
-                                  ),
-                                ),
-                              ),
+                              // InkWell(
+                              //   onTap: () => _launchURL(
+                              //       'https://www.sadique.eloaa.com/resume/sadique.pdf'),
+                              //   child: Padding(
+                              //     padding:
+                              //         const EdgeInsets.symmetric(vertical: 6),
+                              //     child: Row(
+                              //       children: const [
+                              //         Icon(Icons.download,
+                              //             color: Colors.white, size: 20),
+                              //         SizedBox(width: 8),
+                              //         Text(
+                              //           'Download Resume',
+                              //           style: TextStyle(
+                              //             color: Colors.white70,
+                              //             fontSize: 16,
+                              //           ),
+                              //         ),
+                              //       ],
+                              //     ),
+                              //   ),
+                              // ),
                             ],
                           ),
                           const SizedBox(height: 20),
